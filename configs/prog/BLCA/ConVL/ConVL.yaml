@@ -1,0 +1,65 @@
+# 消融实验1：去掉分布对齐损失
+# Ablation Study 1: Remove Distribution Alignment Loss
+
+General:
+    comment: CoProSurv_Ablation1_NoAlignment
+    seed: 2024
+    fp16: true
+    amp_level: O2
+    precision: 16
+    multi_gpu_mode: dp
+    gpus:
+    - 0
+    epochs: 200
+    grad_acc: 2
+    frozen_bn: false
+    patience: 8
+    server: test
+    log_path: logs/
+
+Data:
+    dataset_name: ProgData
+    data_high_dir:  /home/junjianli/data/wsi_features_reextract/TCGA-BLCA/feats-m20-s448-conch_v1/
+    data_low_dir:  /home/junjianli/data/wsi_features_reextract/TCGA-BLCA/feats-m20-s448-conch_v1
+    label_dir: splits/4foldcv/tcga_blca/
+    fold: 1
+    nfold: 4
+    train_dataloader:
+        batch_size: 1
+        num_workers: 8
+    test_dataloader:
+        batch_size: 1
+        num_workers: 8
+
+Model:
+    name: ConVL
+    n_classes: 4
+    survival: true
+    dim_in: 768
+    emb_dim: 256
+    n_protos: 16
+    text_prompt_path: './models/text_prompt/concepts_patch.json'
+    dataset_name: BLCA
+    encoder_model: CONCH_V1
+    use_ot_loss: false
+    concept_weight: 0.5
+    w_er: 0.1
+    w_clst: -0.5
+    w_concept_clst: -0.3
+    concept_agg_mode: mean
+    attention_temperature: 0.1
+    use_distribution_alignment: true
+    use_cross_attention: true
+    use_instance_conditioned_prompt: true
+
+Optimizer:
+    opt: lookahead_radam
+    lr: 0.0002
+    opt_eps: null
+    opt_betas: null
+    momentum: null
+    weight_decay: 1.0e-05
+
+Loss:
+    alpha_surv: 0.0
+

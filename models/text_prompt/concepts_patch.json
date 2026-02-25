@@ -1,0 +1,1192 @@
+{
+  "BLCA": {
+    "full_name": "Bladder urothelial carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal urothelium with preserved architecture",
+        "name_zh": "正常尿路上皮（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Benign multilayered urothelial lining with umbrella cells, preserved polarity, uniform nuclei, and minimal atypia"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts, vessels, and minimal inflammation"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous stroma with elongated, activated fibroblasts and increased collagen deposition"
+      },
+      {
+        "name_en": "Loose stroma with minimal fibrosis",
+        "name_zh": "疏松间质（纤维化少）",
+        "category": "stroma_loose",
+        "description": "Loose connective tissue with minimal collagen and scattered cells"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters or sheets of small lymphocytes within or around tumor nests"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines (ghost cells), eosinophilic cytoplasm, and pyknotic nuclei"
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "BRCA": {
+    "full_name": "Breast invasive carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal ducts and lobules with preserved architecture",
+        "name_zh": "正常导管和小叶（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Benign double-layered ductal and lobular structures without significant atypia, preserved polarity"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts and minimal inflammation"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous stroma with elongated, activated fibroblasts and increased collagen deposition surrounding tumor"
+      },
+      {
+        "name_en": "Loose stroma with minimal fibrosis",
+        "name_zh": "疏松间质（纤维化少）",
+        "category": "stroma_loose",
+        "description": "Loose connective tissue with minimal collagen and scattered cells"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense bands or sheets of lymphocytes adjacent to or interspersed within tumor nests"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiComedo-type necrosis in DCIS or geographic necrosis in high-grade invasive tumors."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "CO&RE": {
+    "full_name": "Colon and rectum adenocarcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal colon mucosa with preserved architecture",
+        "name_zh": "正常结肠黏膜（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Well-organized crypts lined by columnar and goblet cells, maintained polarity, and lamina propria between glands"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts and minimal inflammation"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous tissue surrounding tumor glands with activated fibroblasts and inflammatory cells"
+      },
+      {
+        "name_en": "Loose stroma with minimal fibrosis",
+        "name_zh": "疏松间质（纤维化少）",
+        "category": "stroma_loose",
+        "description": "Loose connective tissue with minimal collagen and scattered cells"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes, peritumoral lymphoid cuffs, or mucosa-associated lymphoid tissue"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiDirty necrosis within glandular lumina or surface ulceration."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "Smooth muscle bundles",
+        "name_zh": "平滑肌束",
+        "category": "muscle",
+        "description": "Bundles of smooth muscle fibers (muscularis mucosae or propria) infiltrated or pushed by tumor"
+      },
+      {
+        "name_en": "Adipose tissue",
+        "name_zh": "脂肪组织",
+        "category": "adipose",
+        "description": "Mature adipocytes in pericolic or mesorectal fat, invaded by tumor or present at resection margin"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "GBMLGG": {
+    "full_name": "Glioblastoma and lower grade glioma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical glial cells with high nuclear grade",
+        "name_zh": "高核级异型性胶质细胞",
+        "category": "tumor_high_grade",
+        "description": "Atypical glial cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated glial cells",
+        "name_zh": "高分化胶质细胞",
+        "category": "tumor_low_grade",
+        "description": "Glial cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal neurons and neuropil",
+        "name_zh": "正常神经元及神经网",
+        "category": "normal_parenchyma",
+        "description": "Residual cortical neurons and neuropil with preserved architecture"
+      },
+      {
+        "name_en": "Normal white matter",
+        "name_zh": "正常白质",
+        "category": "normal_parenchyma",
+        "description": "Myelinated axon bundles with preserved structure"
+      },
+      {
+        "name_en": "Reactive astrocytosis",
+        "name_zh": "反应性星形胶质细胞增生",
+        "category": "reactive",
+        "description": "Enlarged astrocytes with abundant eosinophilic cytoplasm in peritumoral regions"
+      },
+      {
+        "name_en": "Dense aggregates of microglia and macrophages",
+        "name_zh": "密集小胶质细胞和巨噬细胞聚集",
+        "category": "immune_dense",
+        "description": "CD68+ macrophage-rich areas around necrosis and within tumor"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Pseudopalisading necrosis",
+        "name_zh": "栅栏样坏死",
+        "category": "necrosis",
+        "description": "Central necrotic zones with preserved cell outlines, surrounded by densely packed tumor cells"
+      },
+      {
+        "name_en": "Microvascular proliferation",
+        "name_zh": "微血管增生",
+        "category": "vessel_proliferation",
+        "description": "Tufts or glomeruloid clusters of proliferating endothelial cells and pericytes"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "KIRC": {
+    "full_name": "Kidney renal clear cell carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Clear cell carcinoma with high nuclear grade",
+        "name_zh": "高核级透明细胞癌",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with clear cytoplasm, marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Clear cell carcinoma with low nuclear grade",
+        "name_zh": "低核级透明细胞癌",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with clear cytoplasm, relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal renal tubules with preserved architecture",
+        "name_zh": "正常肾小管（结构完整）",
+        "category": "normal_parenchyma",
+        "description": "Benign proximal and distal tubules with preserved brush border and polarity"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Sparse fibrous stroma with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous stroma with activated fibroblasts and increased collagen deposition"
+      },
+      {
+        "name_en": "Tumor-associated thin-walled vasculature",
+        "name_zh": "肿瘤相关薄壁血管网",
+        "category": "vessel_thin",
+        "description": "Thin-walled, sinusoid-like capillaries surrounding and traversing tumor nests"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes in fibrous capsule or stroma"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nuclei"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "KIRP": {
+    "full_name": "Kidney renal papillary cell carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Papillary tumor cells with high nuclear grade",
+        "name_zh": "高核级乳头状肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours lining papillae"
+      },
+      {
+        "name_en": "Papillary tumor cells with low nuclear grade",
+        "name_zh": "低核级乳头状肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia lining papillae"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal renal tubules with preserved architecture",
+        "name_zh": "正常肾小管（结构完整）",
+        "category": "normal_parenchyma",
+        "description": "Non-neoplastic renal cortex components with preserved architecture"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Fibrotic stroma with activated fibroblasts",
+        "name_zh": "纤维化间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Fibrous tissue separating tumor nodules with activated fibroblasts"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes within papillary masses"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiFocal tumor necrosis within papillary masses."
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "LUAD": {
+    "full_name": "Lung adenocarcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets of tumor cells with minimal gland formation"
+      },
+      {
+        "name_en": "Normal alveolar parenchyma",
+        "name_zh": "正常肺泡实质",
+        "category": "normal_parenchyma",
+        "description": "Thin-walled alveoli lined by flat type I and cuboidal type II pneumocytes with preserved architecture"
+      },
+      {
+        "name_en": "Normal bronchial epithelium",
+        "name_zh": "正常支气管上皮",
+        "category": "normal_epithelium",
+        "description": "Ciliated columnar epithelium and club cells in conducting airways with preserved architecture"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Fibrotic stroma with activated fibroblasts, sometimes with honeycomb-like remodeling around tumor"
+      },
+      {
+        "name_en": "Loose stroma with minimal fibrosis",
+        "name_zh": "疏松间质（纤维化少）",
+        "category": "stroma_loose",
+        "description": "Loose connective tissue with minimal collagen and scattered cells"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes, peribronchial or perivascular lymphoid aggregates, and TILs within tumor"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiCentral necrosis within nodules, especially in high-grade tumors."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "LUSC": {
+    "full_name": "Lung squamous cell carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical squamous cells with high nuclear grade",
+        "name_zh": "高核级异型性鳞状细胞",
+        "category": "tumor_high_grade",
+        "description": "Squamous tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated squamous cells",
+        "name_zh": "高分化鳞状细胞",
+        "category": "tumor_low_grade",
+        "description": "Squamous tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of squamous tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal bronchial epithelium with preserved architecture",
+        "name_zh": "正常支气管上皮（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Pseudostratified ciliated epithelium, submucosal glands, and hyaline cartilage plates with preserved architecture"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous tissue with mixed inflammatory cells around tumor nests"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and neutrophils",
+        "name_zh": "密集淋巴细胞和中性粒细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense inflammatory infiltrates within tumor nests and surrounding stroma"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiCentral necrotic areas that may correspond to cavitary lesions."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "SARC": {
+    "full_name": "Sarcoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical spindle cells with high nuclear grade",
+        "name_zh": "高核级异型性梭形细胞",
+        "category": "tumor_high_grade",
+        "description": "Atypical spindle cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Pleomorphic or epithelioid tumor cells",
+        "name_zh": "多形性或上皮样肿瘤细胞",
+        "category": "tumor_variant",
+        "description": "Highly atypical, enlarged cells with marked nuclear pleomorphism and multinucleation"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or fascicular arrangements of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal skeletal muscle",
+        "name_zh": "正常骨骼肌",
+        "category": "normal_parenchyma",
+        "description": "Polygonal multinucleated muscle fibers with preserved architecture"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Myxoid stroma",
+        "name_zh": "黏液样基质",
+        "category": "stroma_myxoid",
+        "description": "Abundant pale myxoid extracellular matrix with scattered tumor cells"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes within or around tumor"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nuclei"
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial liningProminent branching vessels may be present."
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "UCEC": {
+    "full_name": "Uterine corpus endometrial carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with reduced gland formation"
+      },
+      {
+        "name_en": "Normal endometrial glands with preserved architecture",
+        "name_zh": "正常子宫内膜腺体（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Proliferative or secretory endometrial glands with regular spacing and mild cytologic atypia at most"
+      },
+      {
+        "name_en": "Normal endometrial stroma",
+        "name_zh": "正常子宫内膜间质",
+        "category": "normal_stroma",
+        "description": "Loose, small-cell stroma between glands with preserved architecture"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous stroma with activated fibroblasts at invasive front of tumor"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and plasma cells",
+        "name_zh": "密集淋巴细胞和浆细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes and plasma cells within endometrium and myometrium"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiCentral tumor necrosis within glands or solid areas."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "CESC": {
+    "full_name": "Cervical squamous cell carcinoma and endocervical adenocarcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical squamous cells with high nuclear grade",
+        "name_zh": "高核级异型性鳞状细胞",
+        "category": "tumor_high_grade",
+        "description": "Squamous tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated squamous cells",
+        "name_zh": "高分化鳞状细胞",
+        "category": "tumor_low_grade",
+        "description": "Squamous tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of squamous tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal ectocervical squamous epithelium",
+        "name_zh": "正常外宫颈鳞状上皮",
+        "category": "normal_epithelium",
+        "description": "Stratified squamous mucosa with orderly basal-to-superficial maturation and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Normal endocervical glandular epithelium",
+        "name_zh": "正常宫颈管腺上皮",
+        "category": "normal_epithelium",
+        "description": "Uniform mucinous columnar cells lining glands/crypts with smooth gland contours and bland nuclei"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Collagenous fibromuscular tissue with activated fibroblasts, edema, and inflammatory infiltrates adjacent to invasive tumor"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and plasma cells",
+        "name_zh": "密集淋巴细胞和浆细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes and plasma cells within or around tumor nests/glands"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiGeographic tumor necrosis and surface ulceration."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "ESCA": {
+    "full_name": "Esophageal carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical squamous cells with high nuclear grade",
+        "name_zh": "高核级异型性鳞状细胞",
+        "category": "tumor_high_grade",
+        "description": "Squamous tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated squamous cells",
+        "name_zh": "高分化鳞状细胞",
+        "category": "tumor_low_grade",
+        "description": "Squamous tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of squamous tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal esophageal squamous mucosa",
+        "name_zh": "正常食管鳞状黏膜",
+        "category": "normal_epithelium",
+        "description": "Stratified squamous epithelium with preserved basal layer and orderly maturation toward the surface"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Collagen-rich stromal reaction with activated fibroblasts and inflammatory cells surrounding invasive nests/glands"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes within or around tumor"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiFocal tumor necrosis and surface ulceration."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "HNSC": {
+    "full_name": "Head and neck squamous cell carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical squamous cells with high nuclear grade",
+        "name_zh": "高核级异型性鳞状细胞",
+        "category": "tumor_high_grade",
+        "description": "Squamous tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated squamous cells",
+        "name_zh": "高分化鳞状细胞",
+        "category": "tumor_low_grade",
+        "description": "Squamous tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of squamous tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal stratified squamous mucosa",
+        "name_zh": "正常复层鳞状黏膜",
+        "category": "normal_epithelium",
+        "description": "Orderly maturation of squamous epithelium (oral cavity/pharynx/larynx) with preserved polarity and minimal atypia"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Fibroblast-rich desmoplastic stroma with collagen deposition and variable inflammatory infiltrate surrounding tumor nests"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and neutrophils",
+        "name_zh": "密集淋巴细胞和中性粒细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense inflammatory infiltrates within tumor nests and surrounding stroma"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiSurface ulceration with fibrin and focal tumor necrosis."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "LIHC": {
+    "full_name": "Liver hepatocellular carcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical hepatocytes with high nuclear grade",
+        "name_zh": "高核级异型性肝细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor hepatocytes with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated hepatocytes",
+        "name_zh": "高分化肝细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor hepatocytes with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or thickened trabeculae of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal hepatocyte plates",
+        "name_zh": "正常肝细胞索",
+        "category": "normal_parenchyma",
+        "description": "One-cell-thick hepatocyte plates with preserved lobular architecture and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Cirrhosis and bridging fibrosis",
+        "name_zh": "肝硬化和桥接性纤维化",
+        "category": "stroma_desmoplastic",
+        "description": "Fibrous septa with activated fibroblasts bridging portal areas and central veins"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and Kupffer cells",
+        "name_zh": "密集淋巴细胞和库普弗细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes and activated macrophages (Kupffer cells) in portal/lobular areas"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiConfluent necrosis within tumor with hemorrhagic areas."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "PAAD": {
+    "full_name": "Pancreatic adenocarcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal pancreatic ducts",
+        "name_zh": "正常胰腺导管",
+        "category": "normal_epithelium",
+        "description": "Bland cuboidal/columnar duct lining with uniform nuclei and smooth duct profiles"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with CAF-rich fibrosis",
+        "name_zh": "硬化性间质（CAF 富集纤维化）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense collagen with activated fibroblasts (CAFs) and myxoid-to-hyalinized matrix"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes and macrophages",
+        "name_zh": "密集淋巴细胞和巨噬细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes and macrophages scattered in stroma and around malignant ducts"
+      },
+      {
+        "name_en": "Scattered or absent immune cells",
+        "name_zh": "稀疏或缺失免疫细胞",
+        "category": "immune_sparse",
+        "description": "Minimal or absent immune infiltrate in the patch"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiFocal tumor necrosis in invasive fronts."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "SKCM": {
+    "full_name": "Skin cutaneous melanoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical melanocytes with high nuclear grade",
+        "name_zh": "高核级异型性黑色素细胞",
+        "category": "tumor_high_grade",
+        "description": "Atypical melanocytes with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated melanocytes",
+        "name_zh": "高分化黑色素细胞",
+        "category": "tumor_low_grade",
+        "description": "Melanocytes with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of melanocytes with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal epidermis with preserved architecture",
+        "name_zh": "正常表皮（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Stratified squamous epidermis with orderly maturation and a keratin layer, no junctional atypia"
+      },
+      {
+        "name_en": "Normal dermal stroma",
+        "name_zh": "正常真皮间质",
+        "category": "normal_stroma",
+        "description": "Collagen bundles with fibroblasts and vessels"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Dense fibrous stroma with activated fibroblasts, may show desmoplastic reaction or fibrosis adjacent to tumor"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes (brisk TILs)",
+        "name_zh": "密集淋巴细胞聚集（活跃 TILs）",
+        "category": "immune_dense",
+        "description": "Dense bands or sheets of lymphocytes within and around melanoma nestsDensity can range from moderate to brisk"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiMay coexist with tumor necrosis."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  },
+  "STAD": {
+    "full_name": "Stomach adenocarcinoma",
+    "phenotypes": [
+      {
+        "name_en": "Atypical tumor cells with high nuclear grade",
+        "name_zh": "高核级异型性肿瘤细胞",
+        "category": "tumor_high_grade",
+        "description": "Tumor cells with marked nuclear pleomorphism, enlarged nuclei, prominent nucleoli, high N/C ratio, and irregular nuclear contours"
+      },
+      {
+        "name_en": "Well-differentiated tumor cells",
+        "name_zh": "高分化肿瘤细胞",
+        "category": "tumor_low_grade",
+        "description": "Tumor cells with relatively uniform nuclei, preserved architecture, and minimal cytologic atypia"
+      },
+      {
+        "name_en": "Solid sheets of tumor cells",
+        "name_zh": "实性片状肿瘤细胞",
+        "category": "tumor_solid",
+        "description": "Dense sheets or nests of tumor cells with minimal intervening stroma"
+      },
+      {
+        "name_en": "Normal gastric glands with preserved architecture",
+        "name_zh": "正常胃腺体（结构完整）",
+        "category": "normal_epithelium",
+        "description": "Well-formed gastric pits and glands with region-appropriate cell types (foveolar, oxyntic, pyloric) and bland nuclei"
+      },
+      {
+        "name_en": "Normal stroma with fibroblasts",
+        "name_zh": "正常间质（成纤维细胞）",
+        "category": "normal_stroma",
+        "description": "Loose connective tissue with scattered fibroblasts"
+      },
+      {
+        "name_en": "Desmoplastic stroma with activated fibroblasts",
+        "name_zh": "硬化性间质（激活的成纤维细胞）",
+        "category": "stroma_desmoplastic",
+        "description": "Fibroblast-rich collagenous stroma surrounding invasive glands/cells with activated fibroblasts"
+      },
+      {
+        "name_en": "Dense aggregates of lymphocytes",
+        "name_zh": "密集淋巴细胞聚集",
+        "category": "immune_dense",
+        "description": "Dense clusters of lymphocytes, MALT-like lymphoid follicles within or around tumor"
+      },
+      {
+        "name_en": "Coagulative necrosis with ghost cells",
+        "name_zh": "凝固性坏死（鬼影细胞）",
+        "category": "necrosis",
+        "description": "Areas of cell death with preserved cell outlines, eosinophilic cytoplasm, and pyknotic nucleiFocal tumor necrosis and surface ulceration."
+      },
+      {
+        "name_en": "Thin-walled capillaries and vessels",
+        "name_zh": "薄壁毛细血管和血管",
+        "category": "vessel_thin",
+        "description": "Small thin-walled vessels with endothelial lining"
+      },
+      {
+        "name_en": "High cellular density with crowded nuclei",
+        "name_zh": "高细胞密度（核拥挤）",
+        "category": "density_high",
+        "description": "Areas with very high density of cells, nuclei overlapping or closely packed"
+      }
+    ]
+  }
+}
+

@@ -90,7 +90,6 @@ python train.py --stage='test' --config="configs/prog/BLCA/ConVL/ConVL.yaml" --g
 - `text_prompt/`: Concept descriptions per dataset
 
 
-```
 
 ---
 
@@ -173,4 +172,3 @@ python train.py --stage='test' --config="configs/prog/BLCA/ConVL/ConVL.yaml" --g
 - `losses/`、`optimizers/`：损失函数与优化器
 - `text_prompt/`：各数据集概念描述
 
-```

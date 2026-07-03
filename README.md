@@ -1,8 +1,5 @@
 # ConVL: Interpretable Concept-Guided Vision-Language MIL for Survival Analysis in Whole Slide Images
 
----
-
-## English Version
 
 ### 1. Introduction
 
